@@ -1,0 +1,18 @@
+$kind: http-request
+name: New Request
+url: http://127.0.0.1:8000/api/pelanggan
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"nama_lengkap\": \"Muhammad Mizan\",\r
+
+    \    \"no_hp\": \"081234567890\",\r
+
+    \    \"alamat_pelanggan\": \"Blang Pulo\",\r
+
+    \    \"pekerjaan\": \"Mahasiswa\"\r
+
+    }"
+order: 1000

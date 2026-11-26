@@ -1,0 +1,39 @@
+RODACARE - APLIKASI MANAJEMEN SERVICE MOTOR
+Laravel 12 + MySQL + API Postman + Git
+
+1. Ekstrak folder RodaCare ke C:\xampp\htdocs\RodaCare.
+2. Aktifkan Apache dan MySQL dari XAMPP.
+3. Buat database rodacare_db di phpMyAdmin.
+4. Buka folder RodaCare di VS Code.
+5. Jalankan: composer install
+6. Salin .env.example menjadi .env.
+   PowerShell: Copy-Item .env.example .env
+7. Atur DB_CONNECTION=mysql, DB_DATABASE=rodacare_db,
+   DB_USERNAME=root, DB_PASSWORD= (kosong jika default XAMPP).
+8. Jalankan: php artisan key:generate
+9. Jalankan: php artisan migrate
+10. Jalankan: php artisan serve
+11. Buka http://127.0.0.1:8000
+12. Impor RodaCare.postman_collection.json ke Postman.
+
+URUTAN INPUT:
+Pelanggan -> Kendaraan -> Daftar Service -> Data Service -> Pembayaran.
+
+API:
+GET/POST/PUT/DELETE tersedia untuk:
+ /api/pelanggan
+ /api/kendaraan
+ /api/daftar-service
+ /api/data-service
+ /api/pembayaran
+
+Git:
+git init
+git add .
+git commit -m "Initial RodaCare project"
+git branch -M main
+git remote add origin https://github.com/USERNAME/rodacare.git
+git push -u origin main
+
+Ganti USERNAME dan URL repository dengan milik sendiri.
+Jangan unggah file .env atau folder vendor ke Git.

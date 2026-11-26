@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 338e9946-c301-41a2-8f7c-d3dfb6a8adc8
+
+localResources:
+  collections:
+    - ../RodaCare.postman_collection.json
